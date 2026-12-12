@@ -1,0 +1,26 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Downloaded chess engine binaries (auto-downloaded on first run)
+backend/engines/*.exe
+backend/engines/*.zip
+backend/engines/stockfish*
+
+# Node & Frontend build artifacts
+frontend/node_modules/
+frontend/dist/
+
+# Desktop app local storage & machine-specific shortcut
+.app_data/
+*.lnk
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
